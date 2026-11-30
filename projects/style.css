@@ -16,12 +16,19 @@ go ahead and play with these, can you get the colors to change? What do you noti
 
 body {
 
-    color: #252E32;
+    color: #716554;
     background-color: #bdeafc;
     border: 10px dotted #ffffff;
     font-family: 'DM Sans', Arial, sans-serif;
     min-height: 100vh;
     width: 100%;
+
+    background-image : url("../img/Untitled\ Design\ \(6\).png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
 }
 
 img {
@@ -40,7 +47,7 @@ img {
 
 nav a {
   text-decoration: none;
-  color: #252E32;
+  color: #716554;
 }
 
 .centered-nav {
@@ -107,7 +114,7 @@ section {
   list-style-type: none;
   padding: 0;
   margin: 100px;
-   border: 5px dotted #ffffff;
+   border: 4px dashed #ffffff;
 }
 
 article {
@@ -120,4 +127,18 @@ article {
   max-width: 800px;
   margin: 0 auto;
   padding: 20px;
+}
+
+.star {
+  position: absolute;
+  width: 10%;
+  height: auto;
+  top: 5%;
+  right: 2%;
+  transition-duration: 2s;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
 }

@@ -13,10 +13,16 @@ go ahead and play with these, can you get the colors to change? What do you noti
 
 body {
 
-    color: #30302B;
+    color: #464563;
     background-color: #eaeaff;
     border: 10px dotted #ffffff;
-    font-family: 'DM Sans', Arial, sans-serif;;
+    font-family: 'DM Sans', Arial, sans-serif;
+
+background-image : url("../img/Untitled\ Design\ \(2\).png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 iframe {
@@ -27,6 +33,11 @@ iframe {
     width: 853px;
     height: 480px;
     align-items: center;
+}
+
+iframe {
+    border: dashed 3px #ffffff;
+    border-radius: 50px;
 }
 
 nav {
@@ -52,4 +63,9 @@ nav {
 article {
     align-self: center;
     margin: 50px;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 10px;
 }

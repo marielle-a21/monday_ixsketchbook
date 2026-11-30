@@ -13,11 +13,18 @@ go ahead and play with these, can you get the colors to change? What do you noti
 
 body {
 
-    color: #33282F;
+    color: #574261;
     background-color: #fee5ee
     ;
     border: 10px dotted #ffffff;
     font-family: 'DM Sans', Arial, sans-serif;
+
+background-image : url("../img/Untitled\ Design\ \(5\).png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
 }
 
 section.flex-container {
@@ -29,6 +36,7 @@ section.flex-container {
 article {
     align-self: center;
     padding: 20px;
+    margin: 50px;
 
 }
 
@@ -39,15 +47,23 @@ img.flex-item {
     object-fit: cover;
     border-radius: 10px;
     align-self: center;
+    border: 4px dashed #ffffff;
 }
 
+
+
 h2 {
-    color: #33282F;
-    text-shadow: 1px 1px #0d0d0d;
+    color: #574261;
+    text-shadow: 1px 1px #ffffff;
     font-size: 48px;
     align-self: center;
     letter-spacing: .0125em;
     font-family: 'DM Sans', Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 10px;
 }
 
 nav {
