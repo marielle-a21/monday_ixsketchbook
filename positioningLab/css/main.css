@@ -126,10 +126,21 @@ text-align: right;
 /* let's push the text to the right */
 }
 
-.centered-nav {
-  text-align: center;
-  font-size: 9px;
-  margin-top: 20px;
+nav a {
+    top: 5px;
+    text-decoration: none;
+     color: #000000;
+     font-size: 20px;
+     margin-top: 20px;
+     padding: 10px;
+}
+
+nav {
+    position: sticky;
+    top: 5px;
+    text-align: center;
+    margin-top: 20px;
+    border: 2px dashed #ffffff;
 }
 
 

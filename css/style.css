@@ -34,13 +34,14 @@ body {
   background-attachment: fixed;
 }
 
-h1, h2 {
+h2 {
   text-align: center;
  margin-top: 5px;
 }
 
 h1 {
-  margin-top: 30px;
+  text-align: center;
+  margin-top: 50px;
 }
 
 img {
@@ -61,11 +62,11 @@ nav a {
   text-decoration: none;
   color: #96064e;
   border: 2px dashed #ffffff;
+  font-size: 30px;
 }
 
 .centered-nav {
   text-align: center;
-  font-size: 20px;
   margin-top: 20px;
   text-decoration: none;
 }
@@ -109,7 +110,7 @@ section {
     border-width: 6px;
   }
 
-  centered-nav {
+  .centered-nav {
     font-size: 15px;
     padding: 10px;
     
@@ -118,7 +119,10 @@ section {
   .star {
     width: 12%;
   }
-  h1 {
-    font-size: 24px;
-  }
+}
+
+.welcome {
+  font-size: 20px;
+  color: #c64c89;
+  margin-top: 10px;
 }

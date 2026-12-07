@@ -29,7 +29,7 @@ body {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
-}
+
 
 img {
     width: 100%;
@@ -48,7 +48,9 @@ img {
 nav a {
   text-decoration: none;
   color: #716554;
+  padding: 10px;
 }
+
 
 .centered-nav {
   text-align: center;
@@ -112,9 +114,10 @@ section {
   display: flex;
   flex-direction: column;
   list-style-type: none;
-  padding: 0;
+  padding: 5px;
   margin: 100px;
    border: 4px dashed #ffffff;
+   gap: 10px;
 }
 
 article {
@@ -140,5 +143,5 @@ article {
 
 h1 {
     text-align: center;
-    margin-top: 20px;
+    margin-top: 50px;
 }

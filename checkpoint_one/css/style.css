@@ -42,3 +42,31 @@ section.flex-container {
   transform: scale(1.5) rotate(360deg);
   transition-duration: 2s;
 }
+
+nav a {
+    top: 5px;
+    text-decoration: none;
+     color: #000000;
+     font-size: 20px;
+     margin-top: 20px;
+     padding: 10px;
+}
+
+nav {
+    position: sticky;
+    top: 5px;
+    text-align: center;
+    margin-top: 20px;
+    border: 2px dashed #ffffff;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 70px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 5px;
+}

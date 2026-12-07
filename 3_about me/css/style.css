@@ -40,12 +40,23 @@ iframe {
     border-radius: 50px;
 }
 
-nav {
-    position: sticky;
-    top: 0;
+nav a {
+    top: 5px;
     text-decoration: none;
+     color: #464563;
+     font-size: 20px;
+     margin-top: 20px;
+     padding: 10px;
+
 }
 
+nav {
+    position: sticky;
+    top: 5px;
+    text-align: center;
+    margin-top: 20px;
+    border: 2px dashed #ffffff;
+}
 .star {
   position: absolute;
   width: 10%;
@@ -68,4 +79,5 @@ article {
 h1 {
     text-align: center;
     margin-top: 10px;
+    font-size: 70px;
 }
